@@ -48,38 +48,6 @@
 
 ---
 
-### 📊 GitHub Analytics  
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=fareed-aslam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fareed-aslam&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br><br>
-
-<img width="80%" src="https://github-profile-trophy.vercel.app/?username=fareed-aslam&theme=radical&no-frame=true&no-bg=true&margin-w=10" />
-
-</div>
-
----
-
-### 🔥 Popular Repositories  
-
-<div align="center">
-  
-  <a href="https://github.com/fareed-aslam/Monarch-frontend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fareed-aslam&repo=Monarch-frontend&theme=tokyonight&border_color=00ffff" />
-  </a>
-  
-  <a href="https://github.com/fareed-aslam/Frontend-GROCRIA-ex-GREENCART">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fareed-aslam&repo=Frontend-GROCRIA-ex-GREENCART&theme=tokyonight&border_color=00ffff" />
-  </a>
-
-  <a href="https://github.com/fareed-aslam/Flavr-React-Native-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fareed-aslam&repo=Flavr-React-Native-app&theme=tokyonight&border_color=00ffff" />
-  </a>
-  
-</div>
 
 
 ---
