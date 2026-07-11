@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/profile.jpg" width="150" style="border-radius:50%;" alt="Fareed Aslam" />
-
 <h1>Hi, I'm Fareed Aslam 👋</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F9E44&center=true&vCenter=true&width=560&lines=Building+a+TPA+Insurance+Management+System;Claims+%7C+Approvals+%7C+Endorsements+%7C+Automation;Designing+the+Bulk+Endorsement+Matching+Engine;Turning+messy+insurer+Excel+sheets+into+clean+data" alt="Typing SVG" />
@@ -11,22 +9,45 @@
 <br>
 
 ```text
-fareed@dev ------------------------------------------------------------
-███████╗ █████╗       OS: ..................... Claims-OS (TPA Edition)
-██╔════╝██╔══██╗      Host: ................... Third-Party Administrator
-█████╗  ███████║      Kernel: ................. Adjudication Engine v3.x
-██╔══╝  ██╔══██║      Domain: ................. Health & TPA Insurance
-██║     ██║  ██║      Current Build: ........... Endorsement Module
-╚═╝     ╚═╝  ╚═╝       Status: ................. Bulk Matching Engine (WIP)
-------------------------------------------------------------------------
-Languages.Programming: ......... Java, Python, JavaScript, SQL
-Languages.Domain: .............. ICD Codes, Co-pay, Sum Insured, STP
-Stakeholders.Modeled: .......... Insurer, TPA, Policyholder, Provider
-Claim.Paths: .................... Cashless, Reimbursement
-Pipeline.Design: ................ Auto-processed | Review Queue | Exception Queue
-Automation.Focus: ............... OCR/NLP intake, Rules-based eligibility,
-                                   ML auto-adjudication, Fraud detection
-------------------------------------------------------------------------
+t1111:,iLLLti;;i1ttft1LCGGCCLttffLG0080GGCfLCGCCGG  fareed@dev ------------------------
+ttfft;:1GGGCti;i1tffLfC0880CfitfCCGG08888000088880  OS: ..................... Claims-OS (TPA Edition)
+fffLL;,:C000GCLtttLG000000GCCtfL0888@@@@@@@8800000  Host: ................... Third-Party Administrator
+CLG00i,:C0808G0GffG0G00GLCCLtit08@@8@@@@@@@880000G  Kernel: .................. Adjudication Engine v3.x
+008@8;,:G888@80808880Cf1iif0G1t080GG0LCC00LffCCCf1  Domain: .................. Health & TPA Insurance
+888881::C80008G888@C:`..   :Ci;1tt:;C`;i:``;:tii1;  Current Build: ........... Endorsement Module
+CLLCC;,,::,`1C,tLC01;i:;1i` tt:;i1;1G:;1`,ii:11tt,  Status: .................. Bulk Matching Engine (WIP)
+01,1C;,`  ..1Gi;;;1;1t:.::. .,;11f1t0i1tiC8f;itGCi  -------------------------------------
+1i.`f:,` . `tGt111L;`:11;:....:ttftf011f;L8L;;iGG;  Languages.Programming: ... Java, Python, JavaScript, SQL
+fLff1,,,;,,ifGtittC1ifttit;:,`:11ftt0tif;L8Cii;001  Languages.Domain: ........ ICD Codes, Co-pay, Sum Insured, STP
+GCCCi:,iLi1LCCCftfCCLCLLLCC1`;1LtLLC0LLCffCGt1;tLL  Stakeholders.Modeled: .... Insurer, TPA, Policyholder, Provider
+CCCt;iifCCCLLCCCLLCGCCLLLfi,`i1GG000800G0CL0CCL1tC  Claim.Paths: .............. Cashless, Reimbursement
+GGC;`..tGGCCLCG80LfC081i;;:1fiifLLC08888880800GCCG  Pipeline.Design: ......... Auto-processed | Review Queue | Exception Queue
+CC1``.,LGCfLffCGCCCG001:,,f88GLLCLtt11CGGGCCCCCGCC  Automation.Focus: ........ OCR/NLP intake, Rules-based eligibility,
+C1,`..;LLLLLLLLfLG0000G;,L880GGCGGGCL1t;,:::::;tLf                              ML auto-adjudication, Fraud detection
+;,`.`,1LLfffft1C00000880080GGGCGG0000Ltt:if11ti1LL
+,,```,tftfttfff8800G0000GGGGCGGG008800ffttt11iiii1
+1;:;;i11ttt1t1t880GG000GGGGGGGGG008808Lft1;iiiiiii
+tt1;;1iiiiiiiif888G00000GGGGGGGG088888Cfft;;;;;;;;
+1iiiiiiiiiiii;L88800000GG0G000G00888880Lff;::;;;;:
+iiiiiiiiiii;;;C88@88000G00G00G0G08@8880CLfi:,:;;;:
+iiiii;;;;;;;;:G@88@8000G00GG00G0088@@88GLLt:,:;;;:
+iiiiiiii;:;;;;G@88@8000000GG080G808@@880GCf;:,::::
+iiiiiiii;:;;;:G@@8@00000000GG00G088@88800CL;:;::;;
+;;;;;;;i1ii;;:G@@@800000000GGG00008888800GC;ii;;i1
+;::::,,,,,,```L@@@8G0000000GGG000088@8800GC;i111i;
+ii;;iii;::::,,C@@@800000000GGG00088@@8800GL::;;tff
+;;;;iiii;:iiiiG@@@80880088880GG0088@8GCLLGf1;1ttff
+;;;;;;;;;:;iiitCG80888888888@80G0088Cii;10GLLf1;;:
+;;;;i;;;;,;1ii1tL0088888888888880008tiii;,::,:::,,
+i11t1ttt1,ifftttG808888888888088888L111;:   ......
+1ttttttt1:;1i;,;G8888888888888000L:i11;`: .. ....
+``,,,,```;:.... :0@8888888888@8Gi  ,t1.;;.
+     ...`i;``... `t0888t0880Ct:     i` ,i,`.  ....
+.. ......1i  ...   `:1t`;1;`           `i:``,,``,:
+.......  ii       ....              .,,,i;;ii;::;i
+         ;1       ...```.``.        ::::i;:1ttffff
+         ;1.  ..``....``,,.         i1tti111i;;;ii
+.....  ..;1::;;ii;....``,,.        .fffti;1t11111i
 ```
 
 <br>
