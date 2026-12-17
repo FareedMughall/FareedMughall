@@ -26,9 +26,6 @@
   <a href="mailto:mfareedmughalinfo@gmail.com">
     <img src="https://img.shields.io/badge/Email-mfareedmughalinfo%40gmail.com-121212?style=for-the-badge&logo=gmail&logoColor=FF8A00" alt="Email" />
   </a>
-  <a href="https://wa.me/923043010264" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Connect-121212?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
-  </a>
 </p>
 
 </div>
