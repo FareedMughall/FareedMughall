@@ -1,14 +1,4 @@
-<!-- 🌌 Dark Neon Themed Animated GitHub Profile README -->
-<h1 align="center">👋 Hey there, I'm Muhammad Fareed</h1>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&color=06B6D4&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Distributed+Systems+Engineer;Call+me+Fareed+Aslam+👋;Building+Scalable+and+Modern+Apps" />
-</h3>
-<p align="center">
-  <a href="https://portfolio-pi-five-c8noipmde5.vercel.app/fareedCV.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/💾%20Download%20CV-06B6D4?style=for-the-badge&logo=google-drive&logoColor=white" />
-  </a>
-</p>
 <!-- 👁️ Profile Views Counter -->
 <p align="right">
   <img
@@ -16,14 +6,10 @@
     alt="Profile Views"
   />
 </p>
-
-
-
----
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:FD321C,100:FF8A00&height=210&section=header&text=Muhammad%20Fareed&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20DevOps&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Muhammad Fareed Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:FD321C,100:FF8A00&height=210&section=header&text=Fareed%20Mughal&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20DevOps&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Fareed Mughal Header Banner" />
 
 <p align="center">
   <em>Thoughtful interfaces, engineered to last.</em>
