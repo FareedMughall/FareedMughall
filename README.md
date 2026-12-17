@@ -20,72 +20,93 @@
 
 
 ---
-
-### 🚀 About Me  
-💡 I’m a **Full-Stack Developer** passionate about building robust web systems, APIs, and distributed architectures.  
-💬 I enjoy working with **modern technologies**, designing **scalable infrastructures**, and writing **clean, maintainable code**.  
-🎯 Currently exploring **System Design**, **DevOps Automation**, and **Microservices Architecture**.
-
----
-
-### 🧰 Tech Stack & Skills  
-
 <div align="center">
 
-#### 💻 Programming & Databases  
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,nodejs,react,nextjs,mongodb,mysql,postgresql,firebase,sentry,supabase" /><br>
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:FD321C,100:FF8A00&height=210&section=header&text=Muhammad%20Fareed&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20DevOps&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Muhammad Fareed Header Banner" />
 
-#### ⚙️ Frameworks, Libraries & Tools  
-<img src="https://skillicons.dev/icons?i=express,redux,docker,kubernetes,aws,nginx,redis,prisma,graphql,postman,git,github" /><br>
+<p align="center">
+  <em>Thoughtful interfaces, engineered to last.</em>
+</p>
 
-#### ☁️ DevOps, Cloud & Architecture  
-<img src="https://skillicons.dev/icons?i=linux,azure,vercel,netlify,jenkins,cloudflare,heroku" /><br>
-
-#### 🧠 Other Core Concepts  
-<img src="https://skillicons.dev/icons?i=dotnet,webpack,vite,figma,visualstudio,vscode,bash" />
+<!-- Social & Contact Badges -->
+<p align="center">
+  <a href="https://dev-fareed.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-dev--fareed.vercel.app-FD321C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/fareed-m/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-fareed--m-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mfareedmughalinfo@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mfareedmughalinfo%40gmail.com-121212?style=for-the-badge&logo=gmail&logoColor=FF8A00" alt="Email" />
+  </a>
+  <a href="https://wa.me/923043010264" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-Connect-121212?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
+  </a>
+</p>
 
 </div>
 
 ---
 
+### About Me
 
+I'm **Muhammad Fareed**, a **Full Stack Developer** and **Computer Science student at FAST NUCES (Karachi)** building scalable web applications, AI-powered products, and clean backend systems.
+
+- Building full-stack products with **Next.js, React, TypeScript, Node.js, ASP.NET Core, and Python**
+- Exploring **applied AI/ML (RAG pipelines, multimodal tools, computer vision)** and **cloud/DevOps workflows**
+- Focused on clean architecture, fast interfaces, and shipping software that holds up in production
+- Open to **full-stack engineering roles, freelance builds, and technical collaborations**
 
 ---
 
-### 🌈 Contribution Graph  
+### Tech Stack
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fareed-aslam&theme=tokyo-night&bg_color=000000&color=00ffff&line=00ffff&point=00ffff&hide_border=true" width="90%" />
+
+**Frontend & UI**  
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css&theme=dark" alt="Frontend Stack" />
+
+**Backend & Databases**  
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,cs,python,postgres,mongodb,mysql,prisma,redis&theme=dark" alt="Backend and Databases" />
+
+**Cloud, DevOps & Tooling**  
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,git,github,vercel,linux&theme=dark" alt="Cloud and DevOps" />
+
 </div>
 
 ---
 
-### 🌐 Connect With Me  
+### Featured Projects
 
-<p align="center">
-  <a href="https://facebook.com/Muhammad Fareed"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white" /></a>
-  <a href="https://instagram.com/fareed_aslam786"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/Muhammad Fareed"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=LinkedIn&logoColor=white" /></a>
-  <a href="https://x.com/fareed_aslam45"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" /></a>
-  <a href="https://youtube.com/@Fareed Aslam Tv"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white" /></a>
-</p>
-
----
-
-### 💬 Random Dev Quote  
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Dziner.ai** | AI mobile UI studio turning plain-English concepts into multi-screen interactive canvases with exportable code. | `Next.js` `TypeScript` `Tailwind` `AI` | [Live](https://dzinerai.vercel.app) · [Repo](https://github.com/FareedMughall/dziner.ai) |
+| **AI Voicer** | Multilingual AI speech synthesis and custom voice cloning studio powered by serverless GPU workers. | `Next.js` `Python` `Modal` | [Live](https://ai-voicer.vercel.app) · [Repo](https://github.com/FareedMughall/AI-VoiceR-Project) |
+| **Meet Bot AI** | Meeting intelligence workspace with transcripts, structured summaries, action items, and RAG search. | `Next.js` `RAG` `PostgreSQL` | [Live](https://meet-bot-ai.vercel.app) |
+| **Financer** | AI-assisted personal finance tracker with automated receipt OCR, budgeting, and spending insights. | `Next.js` `React` `AI OCR` | [Live](https://financer-khaki.vercel.app) |
+| **ResumiGo** | Guided ATS-friendly résumé builder with live split preview and print-ready PDF exports. | `React` `TypeScript` `PDF` | [Live](https://resumigo-frontend.onrender.com) · [Repo](https://github.com/FareedMughall/ResumiGo-project) |
+| **Royal Eshtate** | Property discovery platform with responsive buy/rent search and multi-dimensional filtering. | `Next.js` `TypeScript` `Tailwind` | [Live](https://royal-eshtate.vercel.app) |
+| **Al Fatah Dental** | Production web platform for a Karachi dental clinic covering treatments and patient enquiries. | `React` `TanStack Query` `ShadCN UI` | [Live](https://www.alfatahdentalcare.com) |
+| **Grocria** | Full-stack MERN grocery commerce storefront with persistent cart, Stripe checkout, and seller dashboard. | `MongoDB` `Express` `React` `Stripe` | [Live](https://frontend-grocria.vercel.app) |
+| **Karachi Traffic Vehicle Detection** | Computer vision pipeline for detecting and analyzing vehicles in Karachi traffic footage. | `Python` `Computer Vision` `ML` | [Repo](https://github.com/FareedMughall/Karachi-Traffic-Vehicle-Detection) |
 
 ---
 
-### ⚡ Fun Fact  
-> “Clean code always looks like it was written by someone who cares.”
+### GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=FareedMughall&theme=dark&background=0A0A0A&border=262626&stroke=262626&ring=FD321C&fire=FF8A00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF8A00&sideLabels=BFBBBB&dates=888888&hide_border=false" alt="GitHub Streak" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FareedMughall&bg_color=0A0A0A&color=BFBBBB&line=FD321C&point=FF8A00&area=true&area_color=FD321C&hide_border=false&border_color=262626" width="100%" alt="GitHub Activity Graph" />
+
+</div>
 
 ---
 
-### 🧡 Built With Passion  
-<p align="center">
-  Crafted with 💻 by <strong>Muhammad Fareed</strong><br/>
-  <em>(Call me <strong>Fareed Aslam</strong> 👋)</em>
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A00,50:FD321C,100:0A0A0A&height=110&section=footer" width="100%" alt="Footer Wave" />
+</div>
