@@ -73,21 +73,6 @@ I'm **Muhammad Fareed**, a **Full Stack Developer** and **Computer Science stude
 | **Al Fatah Dental** | Production web platform for a Karachi dental clinic covering treatments and patient enquiries. | `React` `TanStack Query` `ShadCN UI` | [Live](https://www.alfatahdentalcare.com) |
 | **Grocria** | Full-stack MERN grocery commerce storefront with persistent cart, Stripe checkout, and seller dashboard. | `MongoDB` `Express` `React` `Stripe` | [Live](https://frontend-grocria.vercel.app) |
 | **Karachi Traffic Vehicle Detection** | Computer vision pipeline for detecting and analyzing vehicles in Karachi traffic footage. | `Python` `Computer Vision` `ML` | [Repo](https://github.com/FareedMughall/Karachi-Traffic-Vehicle-Detection) |
-
----
-
-### GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=FareedMughall&theme=dark&background=0A0A0A&border=262626&stroke=262626&ring=FD321C&fire=FF8A00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF8A00&sideLabels=BFBBBB&dates=888888&hide_border=false" alt="GitHub Streak" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FareedMughall&bg_color=0A0A0A&color=BFBBBB&line=FD321C&point=FF8A00&area=true&area_color=FD321C&hide_border=false&border_color=262626" width="100%" alt="GitHub Activity Graph" />
-
-</div>
-
 ---
 
 <div align="center">
